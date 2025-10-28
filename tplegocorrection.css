@@ -1,0 +1,41 @@
+body {
+    font-family: sans-serif;
+    background-color: grey;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 600px;
+    padding: 16px;
+    background-color: white;
+    margin: auto;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+table, td, th {
+    border: solid 1px black;
+}
+
+td, th {
+    padding: 5px;
+}
+
+.span1 {
+    font-weight: bold;
+    color: brown;
+}
+
+form input[type="text"], input[type="email"] {
+    margin-top: 10px;
+}
+
+textarea {
+    width: 100%;
+    height: 200px;
+}
